@@ -14,19 +14,15 @@ const About = () => {
 
         <div className="text-center">
           <p className="text-lg leading-8 text-gray-600">
-            Full Stack Developer with 4+ years of experience building scalable,
-            high-performance web applications using React, Next.js, Node.js, and
-            TypeScript. Experienced in designing and developing RESTful APIs,
-            responsive frontend interfaces, and cloud-based backend systems
-            deployed on AWS. Strong expertise in the full software development
-            lifecycle, including system design, CI/CD pipelines, and Agile
-            methodologies. Recently focused on AI-powered application
-            development, integrating OpenAI APIs to build intelligent,
-            context-aware systems such as chat-based assistants and automated
-            response generation workflows. Passionate about building AI-driven,
-            performant, and maintainable applications with clean architecture,
-            reusable components, and strong emphasis on user experience and
-            scalability.
+            Software Engineer with 4+ years of experience developing scalable,
+            responsive, user-focused web applications using React.js,
+            JavaScript, TypeScript, and Python. Experienced in building reusable
+            frontend components, integrating RESTful APIs, managing application
+            state, and optimizing performance. Skilled in frontend architecture,
+            backend integration, debugging, code reviews, and delivering
+            production-ready features with cross-functional teams in Agile
+            environments. Currently building AI-powered features that improve
+            workflows and user experiences.
           </p>
 
           {/* STATS */}
@@ -63,24 +59,24 @@ const About = () => {
           <div className="rounded-2xl bg-white p-6 shadow-sm">
             <h3 className="mb-2 font-semibold">Frontend Engineering</h3>
             <p className="text-sm text-gray-500">
-              React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3,
-              Tailwind CSS, UI Performance & Animations
+              React.js, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3,
+              Tailwind CSS, Redux, React Query, responsive UI
             </p>
           </div>
 
           <div className="rounded-2xl bg-white p-6 shadow-sm">
             <h3 className="mb-2 font-semibold">Backend & Cloud</h3>
             <p className="text-sm text-gray-500">
-              Node.js, Express.js, REST APIs, MongoDB, PostgreSQL, MySQL, AWS
-              (EC2, S3, Lambda), Docker, CI/CD
+              Python, RESTful APIs, GraphQL, Go API integration, Supabase,
+              MySQL, AWS, GitHub Actions, CI/CD
             </p>
           </div>
 
           <div className="rounded-2xl bg-white p-6 shadow-sm">
             <h3 className="mb-2 font-semibold">Architecture & Tools</h3>
             <p className="text-sm text-gray-500">
-              System Design, Microservices, Agile/Scrum, Git, GitHub, Jira,
-              Postman, AI Integration
+              Component-based architecture, SSR, SSG, debugging, automated
+              testing, code reviews, Agile/Scrum, Git, performance optimization
             </p>
           </div>
         </div>

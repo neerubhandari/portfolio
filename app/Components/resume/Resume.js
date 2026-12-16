@@ -10,10 +10,25 @@ const Resume = () => {
   return (
     <section id="resume" className="relative py-12">
       <div className="container mx-auto max-w-6xl px-4">
+        <div className="mb-12 text-center">
+          <p className="mb-2 text-xs uppercase tracking-[0.3em] text-[#6C63FF]">
+            Niru Bhandari
+          </p>
+          <h2 className="text-2xl font-bold sm:text-3xl">
+            Software Engineer <span className="text-gray-400">|</span> React.js
+            <span className="text-gray-400"> | </span>JavaScript
+            <span className="text-gray-400"> | </span>TypeScript
+          </h2>
+          <p className="mt-3 text-sm text-gray-500">
+            Texas, USA <span className="px-2">·</span> +1 (682) 216-4914
+            <span className="px-2">·</span> nirubhandari45@gmail.com
+          </p>
+        </div>
+
         {/* Heading */}
         <div className="mb-14 text-center">
           <p className="mb-2 text-xs uppercase tracking-[0.3em] text-[#6C63FF]">
-            Background
+            Professional Experience
           </p>
           <h2 className="text-4xl font-bold">Experience & Education</h2>
         </div>
@@ -73,6 +88,28 @@ const Resume = () => {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+
+        <div className="mt-10 rounded-3xl bg-white p-8 shadow-lg">
+          <h3 className="mb-6 text-lg font-semibold">Technical Skills</h3>
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              ["Languages", "JavaScript (ES6+), TypeScript, Python"],
+              ["Frontend", "React.js, Next.js, HTML5, CSS3, Tailwind CSS"],
+              ["State Management", "Redux, React Query, React Hooks"],
+              ["Backend & APIs", "RESTful APIs, GraphQL, Go API integration, Supabase"],
+              ["Database", "MySQL"],
+              ["Architecture", "Component-based architecture, SSR, SSG, responsive applications"],
+              ["Testing & Debugging", "Application debugging, troubleshooting, automated testing, code reviews"],
+              ["Cloud & DevOps", "AWS, GitHub Actions, CI/CD"],
+              ["Practices", "Agile/Scrum, Git, performance optimization, cross-browser compatibility"],
+            ].map(([label, skills]) => (
+              <div key={label} className="rounded-2xl bg-gray-50 p-5">
+                <h4 className="mb-2 text-sm font-semibold text-gray-800">{label}</h4>
+                <p className="text-sm leading-relaxed text-gray-500">{skills}</p>
+              </div>
+            ))}
           </div>
         </div>
       </div>
