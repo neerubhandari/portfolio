@@ -22,8 +22,10 @@ const Contact = () => {
             </p>
 
             <div className="mt-8 space-y-2 text-sm text-gray-600">
-              <p>📧 nirubhandari45@gmail.com</p>
-              <p>📍 Australia</p>
+              <p>
+                📧 <a href="mailto:nirubhandari45@gmail.com" className="transition hover:text-gray-900">nirubhandari45@gmail.com</a>
+              </p>
+              <p>📍 United States</p>
             </div>
           </div>
 
