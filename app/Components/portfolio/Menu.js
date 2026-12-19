@@ -1,5 +1,11 @@
 const Menu = [
   {
+    id: 7,
+    image: "/jobtrack.png",
+    title: "JobTrack",
+    category: "Applications",
+  },
+  {
     id: 1,
     image: "/ResumeBuilder.png",
     title: "Resume Builder",
