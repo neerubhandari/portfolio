@@ -4,6 +4,7 @@ const Menu = [
     image: "/jobtrack.png",
     title: "JobTrack",
     category: "Applications",
+    href: "https://jobtrack-lac-beta.vercel.app/",
   },
   {
     id: 1,
