@@ -14,15 +14,12 @@ const About = () => {
 
         <div className="text-center">
           <p className="text-lg leading-8 text-gray-600">
-            Software Engineer with 4+ years of experience developing scalable,
-            responsive, user-focused web applications using React.js,
-            JavaScript, TypeScript, and Python. Experienced in building reusable
-            frontend components, integrating RESTful APIs, managing application
-            state, and optimizing performance. Skilled in frontend architecture,
-            backend integration, debugging, code reviews, and delivering
-            production-ready features with cross-functional teams in Agile
-            environments. Currently building AI-powered features that improve
-            workflows and user experiences.
+            Frontend Developer with 4+ years of experience shipping production
+            web applications in React.js, Next.js and TypeScript for
+            international clients. Focused on state management (Redux, React
+            Query), REST and GraphQL integration, and frontend performance.
+            Currently building LLM-powered product features with the OpenAI
+            API.
           </p>
 
           {/* STATS */}
@@ -60,23 +57,23 @@ const About = () => {
             <h3 className="mb-2 font-semibold">Frontend Engineering</h3>
             <p className="text-sm text-gray-500">
               React.js, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3,
-              Tailwind CSS, Redux, React Query, responsive UI
+              Tailwind CSS, Redux, React Query, React Hooks
             </p>
           </div>
 
           <div className="rounded-2xl bg-white p-6 shadow-sm">
-            <h3 className="mb-2 font-semibold">Backend & Cloud</h3>
+            <h3 className="mb-2 font-semibold">APIs, Data & Cloud</h3>
             <p className="text-sm text-gray-500">
-              Python, RESTful APIs, GraphQL, Go API integration, Supabase,
-              MySQL, AWS, GitHub Actions, CI/CD
+              REST APIs, GraphQL, Supabase, OpenAI API, AWS, GitHub Actions,
+              CI/CD, Shopify
             </p>
           </div>
 
           <div className="rounded-2xl bg-white p-6 shadow-sm">
-            <h3 className="mb-2 font-semibold">Architecture & Tools</h3>
+            <h3 className="mb-2 font-semibold">Performance & Quality</h3>
             <p className="text-sm text-gray-500">
-              Component-based architecture, SSR, SSG, debugging, automated
-              testing, code reviews, Agile/Scrum, Git, performance optimization
+              Code splitting, lazy loading, Core Web Vitals, WCAG accessibility,
+              automated and component testing, Git, Agile/Scrum
             </p>
           </div>
         </div>

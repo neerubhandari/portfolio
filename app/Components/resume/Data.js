@@ -5,7 +5,7 @@ const Data = [
     year: "Feb 2025 – Present",
     title: "Freelance Software Developer | AI & Web Development",
     company: "Freelance",
-    desc: "Develop full-stack web applications with React, Next.js, TypeScript, and Python. Integrate OpenAI APIs and LLMs, build REST APIs and reusable responsive interfaces, customize Shopify storefronts, and manage debugging, testing, version control, and deployment.",
+    desc: "Deliver React.js, Next.js and TypeScript web applications for clients end to end. Built LLM-powered features with the OpenAI API that reduced manual processing time by ~50%, designed the REST APIs behind them, and built Shopify storefronts with ~30% better mobile performance.",
   },
   {
     id: 2,
@@ -13,7 +13,7 @@ const Data = [
     year: "Feb 2024 – Jan 2025",
     title: "Frontend Developer",
     company: "Tekkon Technologies",
-    desc: "Built scalable React, Next.js, and TypeScript applications and reusable UI components. Integrated REST and GraphQL APIs with Redux and React Query, improved performance through code splitting and lazy loading, and contributed to AWS and GitHub Actions deployment workflows.",
+    desc: "Built React.js, Next.js and TypeScript applications with Redux and React Query, cutting redundant API calls by ~40%. Improved page load speed by ~35%, reduced bundle size by ~30%, and built an accessible (WCAG) Tailwind CSS component set that cut UI development time by ~25%.",
   },
   {
     id: 3,
@@ -21,7 +21,7 @@ const Data = [
     year: "Feb 2022 – Oct 2023",
     title: "Software Developer",
     company: "WesionaryTEAM",
-    desc: "Developed production applications with React, Next.js, JavaScript, and TypeScript. Integrated Go-based REST APIs, worked with MySQL, and collaborated in Agile teams on architecture, code reviews, debugging, testing, and delivery.",
+    desc: "Built and maintained production React.js, Next.js and TypeScript applications for international clients. Reduced authentication-related bugs by ~30% with standardized auth flows and role-based UI, and helped cut code review turnaround by ~20% through mentoring and shared standards.",
   },
   {
     id: 4,
@@ -29,7 +29,7 @@ const Data = [
     year: "Dec 2020 – Apr 2021",
     title: "Frontend Developer Intern",
     company: "Codavatar Tech Pvt. Ltd.",
-    desc: "Created responsive interfaces and reusable React components, implemented Redux state management, integrated REST APIs, and improved browser compatibility and usability.",
+    desc: "Built reusable React components with Redux, integrated RESTful APIs and fixed cross-browser compatibility issues.",
   },
   {
     id: 5,

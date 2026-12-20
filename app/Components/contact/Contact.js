@@ -25,7 +25,7 @@ const Contact = () => {
               <p>
                 📧 <a href="mailto:nirubhandari45@gmail.com" className="transition hover:text-gray-900">nirubhandari45@gmail.com</a>
               </p>
-              <p>📍 United States</p>
+              <p>📍 Texas, USA</p>
             </div>
           </div>
 

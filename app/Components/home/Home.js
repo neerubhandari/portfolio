@@ -18,19 +18,19 @@ const Home = () => {
 
         {/* Name */}
         <h1 className="mt-6 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl text-gray-900">
-          Hi,I&apos;m <span className="text-violet-600">Niru Bhandari</span>
+          Hi, I&apos;m <span className="text-violet-600">Niru Bhandari</span>
         </h1>
 
         {/* Role */}
         <h2 className="mt-4 text-xl font-semibold text-gray-600">
-          Full Stack Developer
+          Frontend Developer · React.js · Next.js · TypeScript
         </h2>
 
         {/* Description */}
         <p className="mt-6 text-base sm:text-lg leading-7 text-gray-500">
-          I build AI-powered, fast, and scalable web applications using React,
-          Next.js, Node.js, and modern cloud technologies focused on performance
-          and user experience.
+          I build fast, accessible web applications with React, Next.js and
+          TypeScript, with a focus on performance. Currently building
+          LLM-powered product features with the OpenAI API.
         </p>
 
         {/* Buttons */}
@@ -43,7 +43,7 @@ const Home = () => {
           </a>
 
           <a
-            href="#portfolio"
+            href="#work"
             className="rounded-xl border border-violet-600 px-7 py-3 font-semibold text-violet-600 transition hover:bg-violet-600 hover:text-white"
           >
             View Projects

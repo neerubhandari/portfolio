@@ -15,13 +15,16 @@ const Resume = () => {
             Niru Bhandari
           </p>
           <h2 className="text-2xl font-bold sm:text-3xl">
-            Software Engineer <span className="text-gray-400">|</span> React.js
-            <span className="text-gray-400"> | </span>JavaScript
+            Frontend Developer <span className="text-gray-400">|</span> React.js
+            <span className="text-gray-400"> | </span>Next.js
             <span className="text-gray-400"> | </span>TypeScript
           </h2>
           <p className="mt-3 text-sm text-gray-500">
             Texas, USA <span className="px-2">·</span> +1 (682) 216-4914
             <span className="px-2">·</span> nirubhandari45@gmail.com
+          </p>
+          <p className="mt-1 text-sm text-gray-500">
+            U.S. Permanent Resident – No Sponsorship Required
           </p>
         </div>
 
@@ -95,15 +98,11 @@ const Resume = () => {
           <h3 className="mb-6 text-lg font-semibold">Technical Skills</h3>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              ["Languages", "JavaScript (ES6+), TypeScript, Python"],
-              ["Frontend", "React.js, Next.js, HTML5, CSS3, Tailwind CSS"],
-              ["State Management", "Redux, React Query, React Hooks"],
-              ["Backend & APIs", "RESTful APIs, GraphQL, Go API integration, Supabase"],
-              ["Database", "MySQL"],
-              ["Architecture", "Component-based architecture, SSR, SSG, responsive applications"],
-              ["Testing & Debugging", "Application debugging, troubleshooting, automated testing, code reviews"],
-              ["Cloud & DevOps", "AWS, GitHub Actions, CI/CD"],
-              ["Practices", "Agile/Scrum, Git, performance optimization, cross-browser compatibility"],
+              ["Languages", "JavaScript (ES6+), TypeScript, HTML5, CSS3"],
+              ["Frameworks & Libraries", "React.js, Next.js, Redux, React Query, React Hooks, Tailwind CSS"],
+              ["APIs & Data", "REST APIs, GraphQL, Supabase, OpenAI API"],
+              ["Performance & Quality", "Code splitting, lazy loading, Core Web Vitals, WCAG accessibility, automated and component testing"],
+              ["Cloud & Tools", "AWS, GitHub Actions, CI/CD, Git, Shopify, Agile/Scrum"],
             ].map(([label, skills]) => (
               <div key={label} className="rounded-2xl bg-gray-50 p-5">
                 <h4 className="mb-2 text-sm font-semibold text-gray-800">{label}</h4>
